@@ -1,4 +1,7 @@
-# osmo-operator-desktop.iso — v0.2
+https://c54x.org
+
+<img width="1856" height="826" alt="Capture d’écran du 2026-12-17 14-55-01" src="https://github.com/user-attachments/assets/4b91e655-54a0-40e0-8bbe-8ee58c25b804" />
+
 
 ![osmo-operator: the GSM LAB desktop, the mast beacon over the city](https://raw.githubusercontent.com/bbaranoff/osmo-operator/main/configs/osmo-balise-jour.png)
 
